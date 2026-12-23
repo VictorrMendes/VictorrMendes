@@ -62,16 +62,7 @@ Hoje atuo na **Franq** (fintech) como Analista Desenvolvedor de Software fullsta
 
 ---
 
-## `// FOCO PROFISSIONAL`
-
-- Aprofundar expertise no ecossistema **React.js** e componentes escaláveis
-- Evoluir em **Python / Django** e boas práticas de **APIs REST** e modelagem de dados
-- Evoluir em **UX/UI Design**, acessibilidade e performance optimization
-- Expandir **DevOps / Self-Hosted**: Docker, AWS e automação de infraestrutura
-
----
-
-## `// MODO CO-OP · CONTATO`
+## `// CONTATO`
 
 <div align="center">
 
@@ -88,7 +79,7 @@ Hoje atuo na **Franq** (fintech) como Analista Desenvolvedor de Software fullsta
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1000&color=9D4EDD&center=true&width=500&lines=Transformando+c%C3%B3digo+em+experi%C3%AAncias+digitais.;vmstorm.com.br+%7C+PLAYER+1+READY_)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1000&color=9D4EDD&center=true&width=500&lines=Transformando+c%C3%B3digo+em+experi%C3%AAncias+digitais.;vmstorm.com.br+%7C)](https://git.io/typing-svg)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=9d4edd&height=80&section=footer)
 
